@@ -1,0 +1,62 @@
+@font-face {
+  font-family: 'play-write';
+  src: url('../fonts/PlaywriteNO-Regular.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'play-write';
+  src: url('../fonts/PlaywriteNO-Thin.ttf') format('truetype');
+  font-weight: 300;
+  font-style: thin;
+}
+
+@font-face {
+  font-family: 'play-write';
+  src: url('../fonts/PlaywriteNO-Light.ttf') format('truetype');
+  font-weight: 500;
+  font-style: light;
+}
+
+@font-face {
+  font-family: 'bit-count';
+  src: url('../fonts/BitcountGridDouble-Regular.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'bit-count';
+  src: url('../fonts/BitcountGridDouble-Blod.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'bit-count';
+  src: url('../fonts/BitcountGridDouble-Thin.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'science-gothic';
+  src: url('../fonts//ScienceGothic_Condensed-Regular.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'science-gothic';
+  src: url('../fonts//ScienceGothic_Condensed-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'science-gothic';
+  src: url('../fonts//ScienceGothic_Condensed-Thin.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+}
